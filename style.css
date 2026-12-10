@@ -1,0 +1,317 @@
+* { box-sizing: border-box; }
+/*-
+Fonts
+-*/
+
+/*Courier Prime*/
+.courier-prime-regular {
+  font-family: "Courier Prime", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+.courier-prime-bold {
+  font-family: "Courier Prime", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+.courier-prime-regular-italic {
+  font-family: "Courier Prime", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+.courier-prime-bold-italic {
+  font-family: "Courier Prime", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/*-
+Variables
+-*/
+:root{
+    --bg-color:#000c22;
+    --primary-color:#000c52;
+    --secondary-color:#000f66;
+    --tertiary-color:#001380;
+    --accent-color:#FFF3AD;
+    --text-color:#aaaaaa;
+    --link-color:#ffffff;
+    --midground-color:#00102e;
+    --active-color:#001799;
+}
+
+/*-
+Rules
+-*/
+
+/*Body*/
+body{
+    display: grid;
+    place-items: center;
+    min-width: 400px;
+    font-family:"Courier Prime", monospace;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+main{
+    display: grid;
+    place-items: center;
+
+}
+
+/*Headers*/
+header{
+    text-align: center;
+    font-size: larger;
+    background-color: var(--midground-color);
+    width:98vw;
+}
+
+/*Links*/
+a{
+    color: var(--link-color);
+}
+
+/*Nav Bar*/
+nav{
+    padding: 1px 10px;
+    background-color: var(--midground-color);
+    width:98vw;
+}
+nav ul{
+    display:flex;
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+}
+nav a{
+    scale: 0.85;
+    display: block;
+    text-decoration: none;
+    background-color:var(--primary-color);
+    padding: 10px 8px;
+    border-radius: 16px;
+    color: var(--accent-color);
+    scale: 0.90;
+    transition: transform 0.3s ease;
+}
+nav a.active{
+    background-color:var(--active-color);
+}
+nav a:hover{
+    transform: scale(1.1);
+}
+
+/*links*/
+a.button{
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    background-color: var(--primary-color);
+    padding: 8px 8px;
+    border-radius: 16px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    font-size: 32px;
+    scale:0.90;
+    color: var(--accent-color);
+    transition: transform 0.3s ease;
+    max-height: 2em;
+    max-width:fit-content;
+    text-decoration: none;
+}
+a.button:hover{
+    transform: scale(1.1);
+}
+
+/*Sections*/
+section p{
+    background-color: var(--secondary-color);
+    border-radius: 16px;
+    margin: 8px 8px;
+    padding: 8px 8px;
+}
+
+section{
+    max-width: 800px;
+    background-color: var(--primary-color);
+    padding: 10px 8px;
+    border-radius: 16px;
+    margin: 12px 0px;
+    text-align: center;
+}
+
+/*Feature Section*/
+section.feature{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    background-color: var(--midground-color);
+    border-radius: 16px;
+
+}
+section.feature p{
+    display: flex;
+}
+section.feature a:hover{
+    transform: scale(1.05);
+}
+section.feature a{
+    flex: 1;
+    text-decoration: none;
+    color: var(--text-color);
+    background-color:var(--primary-color);
+    border-radius: 16px;
+    text-align: center;
+    scale: 0.90;
+    transition: transform 0.2s ease;
+}
+section.feature article{
+    margin: 0px 4px;
+    background-color:var(--primary-color);
+    border-radius: 16px;
+}
+
+/*Image Section*/
+section.images{
+    background-color:var(--midground-color);
+    display: flex;
+    margin: 8px;
+    padding: 16px;
+}
+
+section.images a{
+    transform: scale(0.90);
+    transition: transform 0.3s ease;
+}
+section.images img{
+    max-width: 100%;
+    margin: 10px 0px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow:0 0 20px 5px var(--primary-color);
+}
+section.images a:hover{
+    transform: scale(1);
+}
+
+/*Charater Bios*/
+section.character-bio{
+    display: flex;
+    padding: 32px;
+}
+section.character-bio img{
+    order: 2;
+    width: 150px;
+    height: auto;
+    margin-left: auto;
+    padding-right: 24px;
+    padding-left: 24px;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+section.character-bio article{
+    order: 1;
+    background-color: var(--tertiary-color);
+    border-radius: 16px;
+    width: 600px;
+}
+
+/*Divs*/
+
+div{
+    background-color: var(--midground-color);
+    border-radius: 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+div>h1{
+    text-align: center;
+    padding-top: 16px;
+}
+
+/*Grid*/
+div.grid{
+    --collums:4;
+    margin: 16px 0px;
+    display: grid;
+    grid-template-columns: repeat(var(--collums), 1fr);
+    gap:16px;
+    max-width: 800px;
+}
+div.grid>*{
+    margin: 8px;
+}
+
+/*Image Grid*/
+div.image-grid img{
+    width: 400px;
+    border-radius: 16px;
+}
+
+/*Color Background Grid*/
+div.color-bg-grid section{
+    --hover-color:var(--active-color);
+    transition: all 0.3s ease;
+    background-color: var(--secondary-color);
+}
+div.color-bg-grid section p{
+    background-color: var(--tertiary-color);
+}
+div.color-bg-grid section:hover{
+    scale:1.05;
+    background-color:var(--hover-color);
+}
+
+
+/*Image Background Grid*/
+div.image-bg-grid{
+    padding:0px;
+    background-color: #00000000;
+}
+div.image-bg-grid section{
+    --game-image:url('Images/NoTexture.png');
+    background-size: cover;
+    margin: 4px;
+    transition: all 0.3s ease;
+    width: 190px; 
+    height: 190px;
+}
+div.image-bg-grid section:hover{
+    transform: scale(1.1);
+    background-image: var(--game-image);
+    background-color: #00000000;
+    text-shadow: 0px 0px 2px #000000ff;
+}
+
+/*Phone stuffs*/
+@media (max-width: 850px) {
+  section.images{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  section.feature{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+  }
+  div.grid{
+    grid-template-columns: repeat(calc(var(--collums) - 1), 1fr);
+  }
+  div.image-bg-grid section{
+    scale:1.2;
+  }
+  div.image-bg-grid{
+    gap: 50px;
+    margin: 64px;
+  }
+  div.grid section{
+    margin: 4px;
+  }
+  div.image-grid img{
+    width: 640px;
+  }
+}
