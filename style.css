@@ -60,6 +60,26 @@ main{
 
 }
 
+/*Footer*/
+footer{
+    align-content: center;
+}
+
+footer img{
+    width: 24px;
+    scale: 0.9;
+    transition: scale 0.3s ease;
+}
+
+footer img:hover{
+    scale:1.1;
+}
+
+footer div{
+    align-content: center;
+    padding: 8px;
+}
+
 /*Headers*/
 header{
     text-align: center;
